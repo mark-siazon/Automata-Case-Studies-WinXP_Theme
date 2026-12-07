@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",
-    "@lucide/astro": "^1.80.0",
+    "@lucide/astro": "^1.86.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
