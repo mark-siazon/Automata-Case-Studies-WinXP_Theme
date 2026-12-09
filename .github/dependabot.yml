@@ -11,3 +11,12 @@ updates:
       - dependency-name: oxc-transform-react
         versions:
           - ">=0.146.0"
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    groups:
+      compatible-updates:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
