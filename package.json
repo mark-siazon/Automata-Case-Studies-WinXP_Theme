@@ -28,6 +28,7 @@
     "tailwindcss": "^4.3.3"
   },
   "overrides": {
+    "css-what": "^8.1.0",
     "path-to-regexp": "^6.2.2",
     "sharp": "^0.35.5"
   }
