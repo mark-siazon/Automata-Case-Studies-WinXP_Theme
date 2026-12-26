@@ -50,7 +50,7 @@ A brief overview of the key directories and files:
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) v22.23.4 or higher (see `engines` in `package.json`)
+- [Node.js](https://nodejs.org/) v26 or higher (see `engines` in `package.json`)
 - npm
 
 ### Installation
